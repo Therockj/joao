@@ -1,0 +1,14 @@
+{
+  "responses": [
+    {
+      "id": "1767625186343",
+      "trigger": "amor",
+      "response": {
+        "type": "text",
+        "content": "oi vida"
+      },
+      "createdAt": "2026-01-05T14:59:46.343Z",
+      "isGlobal": true
+    }
+  ]
+}
